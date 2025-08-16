@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+      
+        <script src="https://kit.fontawesome.com/68c7f5b8d5.js" crossorigin="anonymous"></script> 
+        <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV2334SND8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NV2334SND8');
+</script>
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="./images/Logo 8.30.41 PM.png" class="logo" />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-solid fa-bars" onclick="openmenu()" ></i>
+        </nav>
+        <div class="header-text">
+          <p>Frontend Developer</p>
+          <h1>
+            Hi, I'm <span>Karuna</span> <br />
+            Shrestha from Itahari.
+          </h1>
+        </div>
+      </div>
+    </div>
+    <!-- ------ about ------ -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="./images/user.jpeg" alt=""> 
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I'm Karuna Shrestha, a CSIT student at Tribhuvan University in Nepal with a growing passion for frontend development. My academic journey has provided me with a solid foundation in programming, web development, and software engineering principles, which I apply to turn ideas into interactive, user-friendly websites using HTML, CSS, and JavaScript. I’m constantly exploring new tools and techniques to refine my skills, with a focus on clean design, responsiveness, and user experience. My goal is to create digital solutions that are both functional and visually engaging while contributing to the evolving tech scene in Nepal.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing engaging and user-friendly interfaces</li>
+                            <li><span>Frontend Development</span><br>Building responsive and interactive websites</li>
+                            <li><span>Web App Development</span><br>Creating dynamic, browser-based applications</li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents " id="experience">
+                        <ul>
+                            <li><span>Current Position</span><br>Frontend Developer at XYZ Company</li>
+                            <li><span>Previous Experience</span><br>Intern at ABC Tech Solutions</li>
+                            <li><span>Freelance Projects</span><br>Developed various websites for local businesses</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2022-Current</span><br>Tribhuvan University</li>
+                            <li><span>2020-2022</span><br>Arniko Awasiya Secondary School</li>
+                            <li><span>2010-2020</span><br>Arniko Awasiya Secondary School</li>
+                        </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ------services------ -->
+     <div id="services">
+        <div class="container">
+            <h1 class="sub-tile">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Development</h2>
+                    <p>Bringing user-centered design to life with clean and interactive frontend code.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Designing modern, responsive websites with a focus on usability and aesthetics.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store-ios"></i>
+                    <h2>App Interface Design</h2>
+                    <p>Creating sleek and intuitive interfaces for web and mobile apps.</p>                    <a href="#">Learn More</a>
+                </div>
+            </div>
+        </div>
+     </div>
+    <!-- ------portfolio------ -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                 <div class="work">
+                   <img src="images/work-1.png" alt="">
+                   <div class="layer">
+                    <h3>Social Media App</h3>
+                    <p>The app connects you to the talented people around the world.Download it from Play Store.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                   </div>
+                 </div>
+                 <div class="work">
+                   <img src="images/work-2.png" alt="">
+                   <div class="layer">
+                    <h3>Music App</h3>
+                    <p>The app connects you to the talented people around the world.Download it from Play Store.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                   </div>
+                 </div>
+                 <div class="work">
+                    <img src="images/work-3.png" alt="">
+                    <div class="layer">
+                    <h3>Online Shopping App</h3>
+                    <p>The app connects you to the talented people around the world.Download it from Play Store.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                   </div>
+                 </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+     </div>
+    <!-- ------contact------ -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>karoonasth@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>9819108950</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/karuna.shrestha.553027/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/_karoona_shrestha_/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/karuna-shrestha-263406251/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="./images/CV-Karuna Shrestha 2.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Karuna.<i class="fa-solid fa-heart"></i></p>
+        </div>
+    </div>    
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+    </script>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+        function closemenu() {
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    <script>
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbzXu62_szhKVEJtZteY7Ni6FXe6S8agCY1BZy19IKYsqneEJNUZLzNizCknzIPh5YW9Lg/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully!";
+        setTimeout(function() {
+          msg.innerHTML = "";
+        }, 5000);
+        form.reset(); 
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+  </body>
+</html>
